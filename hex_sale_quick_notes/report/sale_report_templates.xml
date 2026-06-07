@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_saleorder_document_inherit_hex_quick_notes" inherit_id="sale.report_saleorder_document">
+        <xpath expr="//div[@name='so_total_summary']" position="after">
+            <div class="row mt-4" t-if="doc.quick_note_print and doc.quick_note">
+                <div class="col-12">
+                    <strong>Note:</strong>
+                    <div t-field="doc.quick_note"/>
+                </div>
+            </div>
+        </xpath>
+    </template>
+</odoo>

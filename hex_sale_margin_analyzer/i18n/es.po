@@ -1,0 +1,265 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hex_sale_margin_analyzer
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-02-12 00:00+0000\n"
+"PO-Revision-Date: 2024-02-12 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model,name:hex_sale_margin_analyzer.model_res_config_settings
+msgid "Config Settings"
+msgstr "Ajustes de Configuración"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_res_config_settings__enable_margin_analyzer
+msgid "Enable Margin Analyzer"
+msgstr "Habilitar Analizador de Márgenes"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,help:hex_sale_margin_analyzer.field_res_config_settings__enable_margin_analyzer
+msgid "Enable real-time profit margin visibility on Sales Orders"
+msgstr "Habilita la visibilidad del margen de beneficio en tiempo real en los Pedidos de Venta"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_res_config_settings__margin_healthy_threshold
+msgid "Healthy Margin (%)"
+msgstr "Margen Saludable (%)"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,help:hex_sale_margin_analyzer.field_res_config_settings__margin_healthy_threshold
+msgid "Orders above this margin percentage are marked as healthy (green)"
+msgstr "Los pedidos por encima de este porcentaje de margen se marcan como saludables (verde)"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_res_config_settings__margin_warning_threshold
+msgid "Warning Margin (%)"
+msgstr "Margen de Advertencia (%)"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,help:hex_sale_margin_analyzer.field_res_config_settings__margin_warning_threshold
+msgid "Orders below healthy but above this threshold get a warning (yellow)"
+msgstr "Los pedidos por debajo del saludable pero por encima de este umbral reciben una advertencia (amarillo)"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_res_config_settings__show_cost_to_salespeople
+msgid "Show Costs to Sales Team"
+msgstr "Mostrar Costos al Equipo de Ventas"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,help:hex_sale_margin_analyzer.field_res_config_settings__show_cost_to_salespeople
+msgid "Allow salespeople to see product costs (managers always see costs)"
+msgstr "Permitir a los vendedores ver los costos de los productos (los gerentes siempre ven los costos)"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_sale_config_settings_margin_analyzer
+msgid "Margin Analysis"
+msgstr "Análisis de Márgenes"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_sale_config_settings_margin_analyzer
+msgid "💡 How it works:"
+msgstr "💡 Cómo funciona:"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_sale_config_settings_margin_analyzer
+msgid "<strong>💡 How it works:</strong>"
+msgstr "<strong>💡 Cómo funciona:</strong>"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_sale_config_settings_margin_analyzer
+msgid "Green: Margin above healthy threshold"
+msgstr "Verde: Margen por encima del umbral saludable"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_sale_config_settings_margin_analyzer
+msgid "<strong>Green:</strong> Margin above healthy threshold"
+msgstr "<strong>Verde:</strong> Margen por encima del umbral saludable"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_sale_config_settings_margin_analyzer
+msgid "Yellow: Margin between warning and healthy"
+msgstr "Amarillo: Margen entre advertencia y saludable"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_sale_config_settings_margin_analyzer
+msgid "<strong>Yellow:</strong> Margin between warning and healthy"
+msgstr "<strong>Amarillo:</strong> Margen entre advertencia y saludable"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_sale_config_settings_margin_analyzer
+msgid "Red: Margin below warning threshold or at loss"
+msgstr "Rojo: Margen por debajo del umbral de advertencia o en pérdida"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_sale_config_settings_margin_analyzer
+msgid "<strong>Red:</strong> Margin below warning threshold or at loss"
+msgstr "<strong>Rojo:</strong> Margen por debajo del umbral de advertencia o en pérdida"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model,name:hex_sale_margin_analyzer.model_sale_order
+msgid "Sales Order"
+msgstr "Pedido de Venta"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model,name:hex_sale_margin_analyzer.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Línea de Pedido de Venta"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_sale_order__margin_analyzer_enabled
+msgid "Margin Analyzer Enabled"
+msgstr "Analizador de Márgenes Habilitado"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_sale_order__total_margin_amount
+msgid "Total Margin"
+msgstr "Margen Total"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,help:hex_sale_margin_analyzer.field_sale_order__total_margin_amount
+msgid "Total profit margin: (Price - Cost) for all lines"
+msgstr "Margen de beneficio total: (Precio - Costo) para todas las líneas"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,help:hex_sale_margin_analyzer.field_sale_order__total_margin_percent
+msgid "Total margin as percentage of revenue"
+msgstr "Margen total como porcentaje de los ingresos"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_sale_order_line__line_cost
+msgid "Unit Cost"
+msgstr "Costo Unitario"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,help:hex_sale_margin_analyzer.field_sale_order_line__line_cost
+msgid "Cost per unit from product standard price (converted to order currency)"
+msgstr "Costo por unidad del precio estándar del producto (convertido a la moneda del pedido)"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,help:hex_sale_margin_analyzer.field_sale_order_line__total_cost
+msgid "Total cost: Unit Cost × Quantity"
+msgstr "Costo total: Costo Unitario × Cantidad"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_sale_order_line__margin_amount
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_order_form_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_quotation_tree_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_order_tree_margin_analyzer
+msgid "Margin"
+msgstr "Margen"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,help:hex_sale_margin_analyzer.field_sale_order_line__margin_amount
+msgid "Profit: (Price - Cost) × Quantity"
+msgstr "Beneficio: (Precio - Costo) × Cantidad"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,help:hex_sale_margin_analyzer.field_sale_order_line__margin_percent
+msgid "Margin as percentage of line revenue"
+msgstr "Margen como porcentaje de los ingresos de la línea"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_sale_order_line__margin_status
+msgid "Status"
+msgstr "Estado"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_sale_order__total_margin_percent
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_sale_order_line__margin_percent
+msgid "Margin %"
+msgstr "Margen %"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_sale_order__margin_health_status
+msgid "Margin Health"
+msgstr "Salud del Margen"
+
+#. module: hex_sale_margin_analyzer
+#: model:ir.model.fields,field_description:hex_sale_margin_analyzer.field_sale_order_line__total_cost
+msgid "Total Cost"
+msgstr "Costo Total"
+
+#. module: hex_sale_margin_analyzer
+
+#: selection:sale.order,margin_health_status:0
+#: selection:sale.order.line,margin_status:0
+msgid "Excellent"
+msgstr "Excelente"
+
+#. module: hex_sale_margin_analyzer
+#: selection:sale.order,margin_health_status:0
+#: selection:sale.order.line,margin_status:0
+msgid "Good"
+msgstr "Bueno"
+
+#. module: hex_sale_margin_analyzer
+#: selection:sale.order,margin_health_status:0
+#: selection:sale.order.line,margin_status:0
+msgid "Warning"
+msgstr "Advertencia"
+
+#. module: hex_sale_margin_analyzer
+#: selection:sale.order,margin_health_status:0
+#: selection:sale.order.line,margin_status:0
+msgid "Danger"
+msgstr "Peligro"
+
+#. module: hex_sale_margin_analyzer
+#: selection:sale.order,margin_health_status:0
+msgid "Selling at Loss!"
+msgstr "¡Vendiendo con Pérdida!"
+
+#. module: hex_sale_margin_analyzer
+#: selection:sale.order.line,margin_status:0
+msgid "Loss"
+msgstr "Pérdida"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_order_form_margin_analyzer
+msgid "📊 Margin Analysis"
+msgstr "📊 Análisis de Márgenes"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_order_form_margin_analyzer
+msgid "<strong>📊 Margin Analysis</strong>"
+msgstr "<strong>📊 Análisis de Márgenes</strong>"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_order_form_margin_analyzer
+msgid "Total Margin:"
+msgstr "Margen Total:"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_order_form_margin_analyzer
+msgid "Margin %:"
+msgstr "Margen %:"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_order_form_margin_analyzer
+msgid "Health:"
+msgstr "Salud:"
+
+#. module: hex_sale_margin_analyzer
+#: model_terms:ir.ui.view,arch_db:hex_sale_margin_analyzer.view_order_form_margin_analyzer
+msgid "Cost"
+msgstr "Costo"
+
+#. module: hex_sale_margin_analyzer
+#: model:res.groups,name:hex_sale_margin_analyzer.group_margin_cost_visibility
+msgid "Margin Analyzer: See Product Costs"
+msgstr "Analizador de Márgenes: Ver Costos de Productos"
+
+#. module: hex_sale_margin_analyzer
+#: model:res.groups,name:hex_sale_margin_analyzer.group_margin_visible
+msgid "Margin Analyzer: Show Margins"
+msgstr "Analizador de Márgenes: Mostrar Márgenes"

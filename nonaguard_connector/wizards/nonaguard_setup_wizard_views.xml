@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- ═══════════════════════════════════════════════════════
+         NonaGuard Setup Wizard — 3-step guided onboarding
+         ═══════════════════════════════════════════════════════ -->
+
+    <record id="view_nonaguard_setup_wizard_form" model="ir.ui.view">
+        <field name="name">nonaguard.setup.wizard.form</field>
+        <field name="model">nonaguard.setup.wizard</field>
+        <field name="arch" type="xml">
+            <form string="NonaGuard Setup">
+                <div class="oe_title mb-3">
+                    <h2>
+                        <span invisible="state != 'token'">Step 1 of 3 — Paste Your API Token</span>
+                        <span invisible="state != 'test'">Step 2 of 3 — Connection Test</span>
+                        <span invisible="state != 'done'">Step 3 of 3 — Setup Complete!</span>
+                    </h2>
+                </div>
+
+                <group invisible="state != 'token'">
+                    <group>
+                        <field name="api_token" password="True" required="state == 'token'" placeholder="Paste token from nonaguard.com → Settings"/>
+                        <field name="api_url" placeholder="https://api.nonaguard.com/api/v1"/>
+                    </group>
+                    <div class="alert alert-info mt-2" role="alert">
+                        <strong>Where to find your token:</strong>
+                        <ol class="mb-0 mt-1">
+                            <li>Log in to <strong>nonaguard.com</strong></li>
+                            <li>Go to <strong>Settings → Instances</strong></li>
+                            <li>Click <strong>Generate Token</strong> and paste it above</li>
+                        </ol>
+                    </div>
+                </group>
+
+                <group invisible="state != 'test'">
+                    <div class="alert alert-success" role="alert" invisible="not connection_ok">
+                        <strong>✓ Connection Successful</strong>
+                    </div>
+                    <div class="alert alert-danger" role="alert" invisible="connection_ok">
+                        <strong>✗ Connection Failed</strong>
+                    </div>
+                    <group>
+                        <field name="connection_message" readonly="1" nolabel="1" colspan="2" widget="text"/>
+                        <field name="instance_name" invisible="not instance_name"/>
+                    </group>
+                </group>
+
+                <group invisible="state != 'done'">
+                    <div class="alert alert-success" role="alert">
+                        <strong>✓ NonaGuard is now active!</strong>
+                        <p class="mb-0 mt-1">
+                            Your instance will now sync automatically on your plan's schedule.
+                            View your Pulse Score and scan results at
+                            <strong>nonaguard.com</strong> or in
+                            <strong>Settings → NonaGuard</strong>.
+                        </p>
+                    </div>
+                    <group>
+                        <field name="connection_message" readonly="1" nolabel="1" colspan="2" widget="text"/>
+                    </group>
+                </group>
+
+                <field name="state" invisible="1"/>
+                <field name="connection_ok" invisible="1"/>
+
+                <footer>
+                    <button string="Test Connection" name="action_test_connection"
+                            type="object" class="btn-primary"
+                            invisible="state != 'token'"/>
+                    <button string="← Back" name="action_back_to_token"
+                            type="object" class="btn-secondary"
+                            invisible="state != 'test'"/>
+                    <button string="Activate &amp; First Sync" name="action_activate"
+                            type="object" class="btn-primary"
+                            invisible="state != 'test' or not connection_ok"/>
+                    <button string="Close" class="btn-secondary" special="cancel"
+                            invisible="state != 'done'"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action to launch the wizard -->
+    <record id="action_nonaguard_setup_wizard" model="ir.actions.act_window">
+        <field name="name">NonaGuard Setup</field>
+        <field name="res_model">nonaguard.setup.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+</odoo>

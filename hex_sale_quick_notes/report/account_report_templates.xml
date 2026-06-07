@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_invoice_document_inherit_hex_quick_notes" inherit_id="account.report_invoice_document">
+        <xpath expr="//div[@id='total']" position="after">
+            <div class="row mt-4" t-if="o.quick_note_print and o.quick_note">
+                <div class="col-12">
+                    <strong>Note:</strong>
+                    <div t-field="o.quick_note"/>
+                </div>
+            </div>
+        </xpath>
+    </template>
+</odoo>

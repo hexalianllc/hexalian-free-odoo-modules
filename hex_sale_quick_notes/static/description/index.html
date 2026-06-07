@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    
+    <title>Smart Notes & Templates - Odoo 17 Module | Hexalian</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dynamic PDF notes with templates for sales orders, purchases, and invoices.">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">Smart Notes & Templates for Odoo</h2>
+            <h3 class="oe_slogan">Professional PDF notes with dynamic variables for Sales, Purchases & Invoices</h3>
+
+            <div class="oe_span12 text-center" style="margin-top: 32px;">
+                <span class="badge"
+                    style="background:#875A7B; color:white; padding:6px 12px; border-radius:4px; margin:5px;">Odoo
+                    17.0+</span>
+                <span class="badge"
+                    style="background:#875A7B; color:white; padding:6px 12px; border-radius:4px; margin:5px;">Dynamic
+                    Templates</span>
+                <span class="badge"
+                    style="background:#875A7B; color:white; padding:6px 12px; border-radius:4px; margin:5px;">Jinja2
+                    Variables</span>
+                <span class="badge"
+                    style="background:#875A7B; color:white; padding:6px 12px; border-radius:4px; margin:5px;">EN/ES
+                    Translations</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="oe_container oe_dark">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">Overview</h2>
+            <h3 class="oe_slogan">Take control of your business communication</h3>
+            <div class="oe_span6">
+                <p class="oe_mt32">
+                    <span class="fa fa-file-text fa-2x" style="color:#875A7B; float:left; margin-right:16px;"></span>
+                    The <strong>Smart Notes</strong> module empowers you with a robust template engine featuring dynamic
+                    variables (Jinja2), allowing you to standardize and automate your messages across Sales Orders,
+                    Purchase Orders, and Invoices.
+                </p>
+                <p class="oe_mt32">
+                    <span class="fa fa-magic fa-2x" style="color:#875A7B; float:left; margin-right:16px;"></span>
+                    Create a library of reusable notes with <strong>intelligent variable substitution</strong>. Use
+                    placeholders like <code>{{ object.partner_id.name }}</code> to automatically insert customer names,
+                    order totals, dates, and more.
+                </p>
+            </div>
+            <div class="oe_span6">
+                <p class="oe_mt32">
+                    <span class="fa fa-exchange fa-2x" style="color:#875A7B; float:left; margin-right:16px;"></span>
+                    <strong>Auto-Propagation:</strong> Configure templates to automatically copy from Sales Orders to
+                    Invoices or from Purchase Orders to Vendor Bills. Never retype the same instructions again.
+                </p>
+                <p class="oe_mt32">
+                    <span class="fa fa-eye-slash fa-2x" style="color:#875A7B; float:left; margin-right:16px;"></span>
+                    <strong>Dual-Mode:</strong> Toggle "Print Note" to switch between public messages (on PDF reports)
+                    and private internal notes (backend only). Perfect for both customer communication and internal team
+                    coordination.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">Key Features</h2>
+            <h3 class="oe_slogan">Everything you need for smart business communication</h3>
+
+            <div class="oe_span4 text-center">
+                <span class="fa fa-list-alt fa-3x" style="color:#875A7B;"></span>
+                <h4>Template Library</h4>
+                <p class="text-muted">Create reusable note templates for delivery terms, payment instructions, and more
+                </p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-code fa-3x" style="color:#875A7B;"></span>
+                <h4>Dynamic Variables</h4>
+                <p class="text-muted">Use Jinja2 placeholders to auto-fill customer data, prices, dates, and company
+                    info</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-check-square-o fa-3x" style="color:#875A7B;"></span>
+                <h4>Template Mode Toggle</h4>
+                <p class="text-muted">Switch between template-driven notes and free-text custom notes with one checkbox
+                </p>
+            </div>
+        </div>
+
+        <div class="oe_row oe_spaced" style="margin-top:32px;">
+            <div class="oe_span4 text-center">
+                <span class="fa fa-copy fa-3x" style="color:#875A7B;"></span>
+                <h4>Auto-Copy Control</h4>
+                <p class="text-muted">Configure each template to copy automatically from Orders to Invoices/Bills</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-print fa-3x" style="color:#875A7B;"></span>
+                <h4>Print Control</h4>
+                <p class="text-muted">Decide if notes appear on PDF reports or stay as internal backend-only messages
+                </p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-globe fa-3x" style="color:#875A7B;"></span>
+                <h4>Multi-Module Support</h4>
+                <p class="text-muted">Works seamlessly with Sales, Purchase, and Accounting modules</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Module Configuration -->
+    <section class="oe_container oe_dark">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Settings] Module Configuration</h2>
+            <h3 class="oe_slogan">Enable globally from Settings &#8594; Sales</h3>
+
+            <div class="oe_span12">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:20px;">Settings Screen</h4>
+                <p class="text-center" style="margin-bottom:30px;">
+                    Access the module configuration from <strong>Sales &#8594; Configuration &#8594; Settings</strong>. A simple
+                    checkbox enables the Smart Notes functionality across all supported document types.
+                </p>
+                <div style="text-align: center; margin: 30px 0;">
+                    <img src="Captura1.png" alt="Module Settings"
+                        style="max-width: 100%; border: 2px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-center text-muted" style="margin-top: 15px;">
+                    <strong>Configuration Panel:</strong> Enable/disable the module globally with one click. Changes
+                    take effect immediately across Sales Orders, Purchase Orders, and Invoices.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rich Text Editing -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Editor] Rich Text Editor</h2>
+            <h3 class="oe_slogan">Format notes exactly how you want</h3>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">Styled Formatting</h4>
+                <div style="text-align: center; margin: 20px 0;">
+                    <img src="Captura2.png" alt="Rich Text Example"
+                        style="max-width: 100%; border: 2px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-muted text-center">
+                    Use headers, <strong>bold</strong>, <em>italics</em>, colors, sizes, and all default Odoo text
+                    formatting options.
+                </p>
+            </div>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">Simple Notes</h4>
+                <div style="text-align: center; margin: 20px 0;">
+                    <img src="Captura3.png" alt="Simple Note"
+                        style="max-width: 100%; border: 2px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-muted text-center">
+                    Or keep it simple with plain text. The choice is yours with the full Odoo HTML editor at your
+                    disposal.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PDF Output -->
+    <section class="oe_container oe_dark">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[PDF] Professional PDF Output</h2>
+            <h3 class="oe_slogan">Clean, bold labeling on all reports</h3>
+
+            <div class="oe_span12">
+                <div style="text-align: center; margin: 30px 0;">
+                    <img src="Captura4.png" alt="PDF Output"
+                        style="max-width: 100%; border: 2px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <div class="oe_span6">
+                    <h4 style="color:#875A7B;">PDF Appearance:</h4>
+                    <ul class="oe_mt16">
+                        <li><strong>Bold Label:</strong> "Note:" clearly identifies the section</li>
+                        <li><strong>Clean Layout:</strong> Content appears below the label with proper formatting</li>
+                        <li><strong>Positioned Correctly:</strong> On invoices, appears after Terms & Conditions</li>
+                        <li><strong>Respects Styling:</strong> All formatting from the editor is preserved</li>
+                    </ul>
+                </div>
+                <div class="oe_span6">
+                    <h4 style="color:#875A7B;">Print Control:</h4>
+                    <ul class="oe_mt16">
+                        <li><strong>Toggle ON:</strong> Note appears on customer-facing PDF documents</li>
+                        <li><strong>Toggle OFF:</strong> Note visible only in backend, never printed</li>
+                        <li><strong>Per-Document:</strong> Each order/invoice has its own print setting</li>
+                        <li><strong>Internal Use:</strong> Perfect for team instructions and reminders</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Template Management -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Templates] Using Templates</h2>
+            <h3 class="oe_slogan">Switch between template mode and custom notes</h3>
+
+            <div class="oe_span12">
+                <div style="text-align: center; margin: 30px 0;">
+                    <img src="Captura5.png" alt="Use Template Option"
+                        style="max-width: 100%; border: 2px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <div class="oe_span6">
+                    <h4 style="color:#875A7B;">Template Mode:</h4>
+                    <ul class="oe_mt16">
+                        <li><strong>"Use Template?" Checkbox:</strong> Enable to unlock template selector</li>
+                        <li><strong>Template Selector:</strong> Choose from your library of templates</li>
+                        <li><strong>Create On-the-Fly:</strong> Add new templates directly from the dropdown</li>
+                        <li><strong>Read-Only Note:</strong> When using a template, the note field becomes read-only
+                        </li>
+                    </ul>
+                </div>
+                <div class="oe_span6">
+                    <h4 style="color:#875A7B;">Custom Mode:</h4>
+                    <ul class="oe_mt16">
+                        <li><strong>Uncheck Box:</strong> Template selector disappears</li>
+                        <li><strong>Free-Text Entry:</strong> Note field becomes fully editable</li>
+                        <li><strong>Maximum Flexibility:</strong> Write anything you need without restrictions</li>
+                        <li><strong>Best of Both:</strong> Switch modes anytime during document creation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Variables & Auto-Copy -->
+    <section class="oe_container oe_dark">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Smart] Smart Variables & Auto-Copy</h2>
+            <h3 class="oe_slogan">Dynamic content and intelligent propagation</h3>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">Template with Variables</h4>
+                <div style="text-align: center; margin: 20px 0;">
+                    <img src="Captura7.png" alt="Template Setup"
+                        style="max-width: 100%; border: 2px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-muted text-center">
+                    Define templates with Jinja2 variables. Check <strong>"Auto-copy to Invoice/Bill"</strong> to enable
+                    automatic propagation from Orders to Invoices.
+                </p>
+            </div>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">Variable Cheat Sheet</h4>
+                <div style="text-align: center; margin: 20px 0;">
+                    <img src="Captura8.png" alt="Cheat Sheet"
+                        style="max-width: 100%; border: 2px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-muted text-center">
+                    Built-in help page shows all available variables: customer data, order details, company info,
+                    salesperson, and more.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Result Preview -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Result] The Result</h2>
+            <h3 class="oe_slogan">See variables transformed into real data</h3>
+
+            <div class="oe_span12">
+                <div style="text-align: center; margin: 30px 0;">
+                    <img src="Captura9.png" alt="Sales Order Result"
+                        style="max-width: 100%; border: 2px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-center" style="margin: 20px 0; font-size: 1.1em;">
+                    The template text "Hello <code>{{ object.partner_id.name }}</code>" becomes "Hello Azure Interior"
+                    with actual customer data automatically inserted.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Auto-Propagation Proof -->
+    <section class="oe_container oe_dark">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Auto-copy] Auto-Propagation in Action</h2>
+            <h3 class="oe_slogan">From Sales Order to Invoice automatically</h3>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">Backend View</h4>
+                <div style="text-align: center; margin: 20px 0;">
+                    <img src="Captura6.png" alt="Backend Result"
+                        style="max-width: 100%; border: 2px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-muted text-center">
+                    The Sales Order shows the rendered note with real customer data.
+                </p>
+            </div>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">Invoice Result</h4>
+                <div style="text-align: center; margin: 20px 0;">
+                    <img src="Captura10.png" alt="Invoice Result"
+                        style="max-width: 100%; border: 2px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-muted text-center">
+                    When the invoice is created, the note is automatically copied with <strong>identical content and
+                        print settings</strong> because "Auto-copy" was enabled.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specs -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Settings] Technical Specifications</h2>
+
+            <div class="oe_span4 text-center">
+                <span class="fa fa-check-circle fa-3x" style="color:#875A7B;"></span>
+                <h4>Compatibility</h4>
+                <p class="text-muted">Odoo 17.0<br>(Community and Enterprise)</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-puzzle-piece fa-3x" style="color:#875A7B;"></span>
+                <h4>Dependencies</h4>
+                <p class="text-muted">sale_management, account, purchase, mail</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-language fa-3x" style="color:#875A7B;"></span>
+                <h4>Translations</h4>
+                <p class="text-muted">EN English / ES Spanish<br>(Fully Translated)</p>
+            </div>
+        </div>
+    </section>
+        <!-- Hexalian: Odoo Apps support -->
+        <div class="content-section" style="text-align: center; background: #f8fafc; padding: 28px 20px; margin-top: 32px; border-top: 1px solid #e2e8f0; border-radius: 8px;">
+            <h2 style="color: #312e81; margin-bottom: 12px;">Support &amp; contact</h2>
+            <p style="font-size: 0.95em; color: #475569; margin: 0 0 12px 0;"><strong>Free module</strong> &mdash; full source included.</p>
+            <p style="font-size: 1.05em; line-height: 1.8; margin: 0 0 8px 0;">
+                Questions, setup help, or bug reports:
+                <a href="mailto:support@hexalian.com">support@hexalian.com</a>
+            </p>
+            <p style="font-size: 0.9em; color: #64748b; margin: 0;">
+                Built by Hexalian LLC &middot; Odoo 17.0 Community &amp; Enterprise
+            </p>
+            <p style="font-size: 0.85em; color: #94a3b8; margin: 12px 0 0 0;">
+                ZIP buyers: see README.md in this module for Gumroad, store, and book links.
+            </p>
+        </div>
+        <!-- Hexalian: Related modules -->
+        <div class="content-section" style="text-align: center; padding: 24px 16px; background: #f8fafc;">
+            <h2 style="color: #875A7B; margin-bottom: 16px;">Related Odoo modules (Odoo 17)</h2>
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/hex_sale_margin_analyzer" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">Sales Margin Analyzer</a>
+            </div>
+<div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/hex_report_studio" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">Hex Report Studio</a>
+            </div>
+<div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/hex_bulk_order_form" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">B2B Quick Order & Bulk Order Form</a>
+            </div>
+<div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/nonaguard_connector" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">NonaGuard Connector</a>
+            </div>
+            </div>
+        </div>
+        <!-- Hexalian: end footers -->
+
+        <!-- Footer -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <div class="oe_span12 text-center">
+                <h3 style="color:#875A7B;">Developed by Hexalian LLC</h3>
+                <p class="text-muted">Premium Odoo Modules & Customization</p>
+
+
+
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

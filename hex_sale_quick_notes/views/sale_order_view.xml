@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form_inherit_hex_quick_notes" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.hex.quick.notes</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='note']" position="before">
+                <field name="quick_note_print" groups="hex_sale_quick_notes.group_use_quick_notes"/>
+                <field name="use_template" groups="hex_sale_quick_notes.group_use_quick_notes"/>
+                <field name="note_template_id" placeholder="Select a template..." 
+                       invisible="not use_template" required="use_template"
+                       groups="hex_sale_quick_notes.group_use_quick_notes"/>
+                <field name="quick_note" 
+                       readonly="use_template" force_save="1"
+                       options="{'collaborative': true, 'resizable': false}" placeholder="Add a quick note..." 
+                       groups="hex_sale_quick_notes.group_use_quick_notes"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

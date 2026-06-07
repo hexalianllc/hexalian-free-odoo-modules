@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- NonaGuard Manager group: full access to NonaGuard settings and data -->
+    <record id="group_nonaguard_manager" model="res.groups">
+        <field name="name">NonaGuard Manager</field>
+        <field name="category_id" ref="base.module_category_extra_tools"/>
+        <field name="comment">
+            Users in this group can configure NonaGuard settings,
+            view scan history, and trigger manual syncs.
+        </field>
+    </record>
+
+    <!-- Auto-assign NonaGuard Manager to all System (Administration) users -->
+    <record id="base.group_system" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('nonaguard_connector.group_nonaguard_manager'))]"/>
+    </record>
+
+</odoo>

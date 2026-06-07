@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <!-- Default system parameters (use set_param for upsert safety) -->
+        <function model="ir.config_parameter" name="set_param">
+            <value>nonaguard.enabled</value>
+            <value>False</value>
+        </function>
+
+        <function model="ir.config_parameter" name="set_param">
+            <value>nonaguard.sync_frequency</value>
+            <value>6</value>
+        </function>
+
+        <function model="ir.config_parameter" name="set_param">
+            <value>nonaguard.last_sync_status</value>
+            <value></value>
+        </function>
+
+        <function model="ir.config_parameter" name="set_param">
+            <value>nonaguard.auto_sync_enabled</value>
+            <value>True</value>
+        </function>
+
+    </data>
+</odoo>

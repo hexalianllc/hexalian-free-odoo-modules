@@ -1,0 +1,185 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#   * nonaguard_connector
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_res_config_settings__nonaguard_api_token
+msgid "NonaGuard API Token"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_res_config_settings__nonaguard_instance_id
+msgid "Instance ID"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_res_config_settings__nonaguard_enabled
+msgid "Enable NonaGuard Sync"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_res_config_settings__nonaguard_last_sync
+msgid "Last Sync"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_res_config_settings__nonaguard_last_sync_status
+msgid "Last Sync Status"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_res_config_settings__nonaguard_last_pulse_score
+msgid "Last Pulse Score"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_res_config_settings__nonaguard_last_heartbeat
+msgid "Last Heartbeat"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_res_config_settings__nonaguard_sync_frequency
+msgid "Sync Frequency"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,selection:nonaguard_connector.field_res_config_settings__nonaguard_sync_frequency
+msgid "Every hour"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,selection:nonaguard_connector.field_res_config_settings__nonaguard_sync_frequency
+msgid "Every 6 hours"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,selection:nonaguard_connector.field_res_config_settings__nonaguard_sync_frequency
+msgid "Every 12 hours"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,selection:nonaguard_connector.field_res_config_settings__nonaguard_sync_frequency
+msgid "Daily"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__name
+msgid "Scan Reference"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__scan_date
+msgid "Scan Date"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__status
+msgid "Status"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__pulse_score
+msgid "Pulse Score"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__modules_count
+msgid "Modules Scanned"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__users_count
+msgid "Active Users"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__custom_modules_count
+msgid "Custom Modules"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__warnings_count
+msgid "Warnings"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__duration
+msgid "Duration (s)"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__error_message
+msgid "Error Details"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_scan__summary
+msgid "Summary"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_log__level
+msgid "Level"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_log__category
+msgid "Category"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_nonaguard_log__message
+msgid "Message"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:res.groups,name:nonaguard_connector.group_nonaguard_manager
+msgid "NonaGuard Manager"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.cron,name:nonaguard_connector.ir_cron_nonaguard_sync
+msgid "NonaGuard: Sync Data"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.cron,name:nonaguard_connector.ir_cron_nonaguard_heartbeat
+msgid "NonaGuard: Heartbeat"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_res_config_settings__nonaguard_last_grade
+msgid "Last Grade"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.model.fields,field_description:nonaguard_connector.field_res_config_settings__nonaguard_consecutive_failures
+msgid "Consecutive Failures"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.actions.server,name:nonaguard_connector.action_nonaguard_run_compliance
+msgid "Run Compliance Check"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.actions.server,name:nonaguard_connector.action_nonaguard_check_upgrade_readiness
+msgid "Check Upgrade Readiness"
+msgstr ""
+
+#. module: nonaguard_connector
+#: model:ir.cron,name:nonaguard_connector.ir_cron_nonaguard_cleanup
+msgid "NonaGuard: Cleanup Old Data"
+msgstr ""

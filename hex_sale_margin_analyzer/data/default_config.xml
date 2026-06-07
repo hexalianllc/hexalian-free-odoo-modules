@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        
+        <!-- Default Configuration Parameters -->
+        <record id="default_margin_healthy_threshold" model="ir.config_parameter">
+            <field name="key">hex_sale_margin_analyzer.margin_healthy_threshold</field>
+            <field name="value">0.30</field>
+        </record>
+
+        <record id="default_margin_warning_threshold" model="ir.config_parameter">
+            <field name="key">hex_sale_margin_analyzer.margin_warning_threshold</field>
+            <field name="value">0.15</field>
+        </record>
+
+        <record id="default_show_cost_to_salespeople" model="ir.config_parameter">
+            <field name="key">hex_sale_margin_analyzer.show_cost_to_salespeople</field>
+            <field name="value">False</field>
+        </record>
+
+    </data>
+</odoo>

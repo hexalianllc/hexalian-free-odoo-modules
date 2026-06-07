@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Sales Order Form View with Margin Analyzer -->
+    <record id="view_order_form_margin_analyzer" model="ir.ui.view">
+        <field name="name">sale.order.form.margin.analyzer</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            
+            <!-- Add Margin Summary in Header Statusbar Area -->
+            <xpath expr="//header" position="after">
+                <div class="alert alert-info mb-3" role="alert" 
+                     groups="hex_sale_margin_analyzer.group_margin_visible"
+                     invisible="not margin_analyzer_enabled or state in ['cancel']" 
+                     style="margin: 16px 16px 0 16px;">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <strong>📊 Margin Analysis</strong>
+                        </div>
+                        <div class="col-md-3">
+                            <span class="text-muted">Total Margin:</span>
+                            <field name="total_margin_amount" class="fw-bold mx-2" widget="monetary"/>
+                        </div>
+                        <div class="col-md-3">
+                            <span class="text-muted">Margin %:</span>
+                            <field name="total_margin_percent" class="fw-bold mx-2" widget="percentage"/>
+                        </div>
+                        <div class="col-md-3">
+                            <span class="text-muted">Health:</span>
+                            <field name="margin_health_status" widget="badge" 
+                                   decoration-success="margin_health_status in ['excellent', 'good']"
+                                   decoration-warning="margin_health_status == 'warning'"
+                                   decoration-danger="margin_health_status in ['danger', 'loss']"/>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+
+            <!-- Add Margin columns to order lines -->
+            <xpath expr="//field[@name='order_line']/tree/field[@name='price_subtotal']" position="after">
+                <field name="total_cost" 
+                       string="Cost" 
+                       widget="monetary" 
+                       optional="hide"
+                       groups="hex_sale_margin_analyzer.group_margin_cost_visibility"
+                       column_invisible="not parent.margin_analyzer_enabled"/>
+                <field name="margin_amount" 
+                       string="Margin $" 
+                       widget="monetary"
+                       optional="show"
+                       groups="hex_sale_margin_analyzer.group_margin_visible"
+                       column_invisible="not parent.margin_analyzer_enabled"/>
+                <field name="margin_percent" 
+                       string="Margin %" 
+                       widget="percentage"
+                       optional="show"
+                       groups="hex_sale_margin_analyzer.group_margin_visible"
+                       decoration-success="margin_status in ['excellent', 'good']"
+                       decoration-warning="margin_status == 'warning'"
+                       decoration-danger="margin_status in ['danger', 'loss']"
+                       column_invisible="not parent.margin_analyzer_enabled"/>
+                <field name="margin_status" 
+                       string="Status" 
+                       widget="badge"
+                       optional="show"
+                       groups="hex_sale_margin_analyzer.group_margin_visible"
+                       decoration-success="margin_status in ['excellent', 'good']"
+                       decoration-warning="margin_status == 'warning'"
+                       decoration-danger="margin_status in ['danger', 'loss']"
+                       column_invisible="not parent.margin_analyzer_enabled"/>
+            </xpath>
+
+            <!-- Add invisible helper fields -->
+            <xpath expr="//field[@name='order_line']" position="before">
+                <field name="margin_analyzer_enabled" invisible="1"/>
+            </xpath>
+
+        </field>
+    </record>
+
+
+    <!-- Sales Order Tree View - Add Margin Column -->
+    <record id="view_quotation_tree_margin_analyzer" model="ir.ui.view">
+        <field name="name">sale.quotation.tree.margin.analyzer</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_quotation_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='amount_total']" position="after">
+                <field name="margin_health_status" column_invisible="True"/>
+                <field name="total_margin_amount" 
+                       string="Margin" 
+                       widget="monetary" 
+                       optional="hide"
+                       groups="hex_sale_margin_analyzer.group_margin_visible"
+                       sum="Total Margin"/>
+                <field name="total_margin_percent" 
+                       string="Margin %" 
+                       widget="percentage" 
+                       optional="show"
+                       groups="hex_sale_margin_analyzer.group_margin_visible"
+                       decoration-success="margin_health_status in ['excellent', 'good']"
+                       decoration-warning="margin_health_status == 'warning'"
+                       decoration-danger="margin_health_status in ['danger', 'loss']"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Sales Order Tree View (Orders) - Add Margin Column -->
+    <record id="view_order_tree_margin_analyzer" model="ir.ui.view">
+        <field name="name">sale.order.tree.margin.analyzer</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='amount_total']" position="after">
+                <field name="margin_health_status" column_invisible="True"/>
+                <field name="total_margin_amount" 
+                       string="Margin" 
+                       widget="monetary" 
+                       optional="hide"
+                       groups="hex_sale_margin_analyzer.group_margin_visible"
+                       sum="Total Margin"/>
+                <field name="total_margin_percent" 
+                       string="Margin %" 
+                       widget="percentage" 
+                       optional="show"
+                       groups="hex_sale_margin_analyzer.group_margin_visible"
+                       decoration-success="margin_health_status in ['excellent', 'good']"
+                       decoration-warning="margin_health_status == 'warning'"
+                       decoration-danger="margin_health_status in ['danger', 'loss']"/>
+            </xpath>
+        </field>
+    </record>
+
+
+</odoo>

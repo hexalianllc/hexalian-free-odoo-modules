@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Inherit res.config.settings form to add NonaGuard section -->
+    <record id="res_config_settings_view_form_nonaguard" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.nonaguard</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base_setup.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app string="NonaGuard" name="nonaguard_connector"
+                     groups="nonaguard_connector.group_nonaguard_manager">
+
+                    <!-- ── Connection ──────────────────────────── -->
+                    <!-- Hidden computed field required for visibility rules -->
+                    <field name="nonaguard_api_token_set" invisible="True"/>
+
+                    <!-- Setup required banner: visible when no token is set -->
+                    <div class="row mt8 o_settings_container"
+                        invisible="nonaguard_api_token_set">
+                        <div class="col-12 o_setting_box">
+                            <div class="alert alert-info mb-0" role="alert"
+                                 style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+                                <span style="font-size:24px; flex-shrink:0;">&#x1F6E1;</span>
+                                <div style="flex:1; min-width:200px;">
+                                    <strong>NonaGuard is installed but not yet activated.</strong><br/>
+                                    <span class="text-muted" style="font-size:12px;">
+                                        You need an API token from
+                                        <a href="https://nonaguard.com/signup?utm_source=odoo_settings&amp;utm_medium=connector_module"
+                                           target="_blank">nonaguard.com</a>
+                                        (Solo plan or higher, 3-day free trial available).
+                                    </span>
+                                </div>
+                                <button name="%(nonaguard_connector.action_nonaguard_setup_wizard)d"
+                                        type="action"
+                                        string="Run Setup Wizard &#x2192;"
+                                        class="btn-primary"/>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2>Connection</h2>
+                    <div class="row mt16 o_settings_container">
+                        <div class="col-12 col-lg-6 o_setting_box">
+                            <div class="o_setting_left_pane">
+                                <field name="nonaguard_enabled"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="nonaguard_enabled"/>
+                                <div class="text-muted">
+                                    Enable automatic data synchronization with
+                                    <a href="https://nonaguard.com" target="_blank">NonaGuard</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row mt16 o_settings_container"
+                        invisible="not nonaguard_enabled">
+                        <div class="col-12 col-lg-6 o_setting_box">
+                            <div class="o_setting_left_pane"/>
+                            <div class="o_setting_right_pane">
+                                <label for="nonaguard_api_token"/>
+                                <div class="text-muted">
+                                    Get your token at
+                                    <a href="https://nonaguard.com/dashboard/settings"
+                                       target="_blank">nonaguard.com/dashboard/settings</a>
+                                </div>
+                                <field name="nonaguard_api_token"
+                                       password="True"
+                                       placeholder="Paste your API token here"/>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ── Status Dashboard ────────────────────── -->
+                    <div invisible="not nonaguard_enabled">
+                        <h2>Status</h2>
+                        <div class="row mt16 o_settings_container">
+                            <div class="col-12 col-lg-6 o_setting_box">
+                                <div class="o_setting_left_pane"/>
+                                <div class="o_setting_right_pane">
+                                    <label for="nonaguard_instance_id"/>
+                                    <field name="nonaguard_instance_id"
+                                           placeholder="Will be assigned after first sync"/>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-6 o_setting_box">
+                                <div class="o_setting_left_pane"/>
+                                <div class="o_setting_right_pane">
+                                    <label for="nonaguard_last_sync"/>
+                                    <field name="nonaguard_last_sync"/>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mt16 o_settings_container">
+                            <div class="col-12 col-lg-6 o_setting_box">
+                                <div class="o_setting_left_pane"/>
+                                <div class="o_setting_right_pane">
+                                    <label for="nonaguard_last_sync_status"/>
+                                    <field name="nonaguard_last_sync_status"/>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-6 o_setting_box">
+                                <div class="o_setting_left_pane"/>
+                                <div class="o_setting_right_pane">
+                                    <label for="nonaguard_last_pulse_score"/>
+                                    <field name="nonaguard_last_pulse_score"/>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mt16 o_settings_container">
+                            <div class="col-12 col-lg-6 o_setting_box">
+                                <div class="o_setting_left_pane"/>
+                                <div class="o_setting_right_pane">
+                                    <label string="Odoo Status" for="nonaguard_odoo_status"/>
+                                    <field name="nonaguard_odoo_status" readonly="1"/>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-6 o_setting_box">
+                                <div class="o_setting_left_pane"/>
+                                <div class="o_setting_right_pane">
+                                    <label for="nonaguard_last_grade"/>
+                                    <field name="nonaguard_last_grade"/>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mt16 o_settings_container">
+                            <div class="col-12 col-lg-6 o_setting_box">
+                                <div class="o_setting_left_pane"/>
+                                <div class="o_setting_right_pane">
+                                    <label string="Last Connection Check" for="nonaguard_last_heartbeat"/>
+                                    <field name="nonaguard_last_heartbeat"/>
+                                    <div class="text-muted small">Lightweight ping every 5 min — only verifies connectivity, does not sync data.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Circuit Breaker Warning -->
+                            <div class="row mt8 o_settings_container"
+                                invisible="not nonaguard_last_sync_status_detail">
+                            <div class="col-12 o_setting_box">
+                                <div class="alert alert-warning mb-0" role="alert">
+                                    <strong>⚠ Sync Issue:</strong>
+                                    <field name="nonaguard_last_sync_status_detail" readonly="1" nolabel="1"/>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="row mt16 o_settings_container"
+                            invisible="not nonaguard_api_token_set">
+                            <div class="col-12 o_setting_box">
+                                <div class="o_setting_left_pane"/>
+                                <div class="o_setting_right_pane">
+                                    <button name="action_nonaguard_sync_now"
+                                            type="object"
+                                            string="⟳ Sync Now"
+                                            class="btn-primary me-2"
+                                            icon="fa-refresh"/>
+                                    <button name="action_nonaguard_test_connection"
+                                            type="object"
+                                            string="Test Connection"
+                                            class="btn-secondary me-2"
+                                            icon="fa-plug"/>
+                                    <button name="action_reset_instance_id"
+                                            type="object"
+                                            string="Reset Instance"
+                                            class="btn-secondary me-2"
+                                            icon="fa-unlink"/>
+                                    <button name="action_nonaguard_run_diagnostics"
+                                            type="object"
+                                            string="Run Diagnostics"
+                                            class="btn-secondary me-2"
+                                            icon="fa-stethoscope"/>
+                                    <button name="action_nonaguard_run_compliance"
+                                            type="object"
+                                            string="Compliance Check"
+                                            class="btn-secondary me-2"
+                                            icon="fa-check-square-o"/>
+                                    <button name="action_nonaguard_check_upgrade_readiness"
+                                            type="object"
+                                            string="Upgrade Readiness"
+                                            class="btn-secondary me-2"
+                                            icon="fa-arrow-circle-up"/>
+                                    <button name="action_nonaguard_validate_config"
+                                            type="object"
+                                            string="Validate Config"
+                                            class="btn-secondary me-2"
+                                            icon="fa-check-circle"/>
+                                    <button name="action_nonaguard_open_dashboard"
+                                            type="object"
+                                            string="Open Dashboard"
+                                            class="btn-secondary me-2"
+                                            icon="fa-external-link"/>
+                                    <button name="action_nonaguard_view_logs"
+                                            type="object"
+                                            string="Activity Log"
+                                            class="btn-secondary"
+                                            icon="fa-list-alt"/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ── Environment Configuration ──────────── -->
+                    <div invisible="not nonaguard_enabled">
+                        <h2>Environment</h2>
+                        <div class="row mt16 o_settings_container">
+                            <div class="col-12 col-lg-6 o_setting_box">
+                                <div class="o_setting_left_pane"/>
+                                <div class="o_setting_right_pane">
+                                    <label for="nonaguard_environment"/>
+                                    <div class="text-muted">
+                                        Calibrates alert severity — staging/development suppresses
+                                        false positives for debug mode, missing backups, etc.
+                                    </div>
+                                    <field name="nonaguard_environment"/>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-6 o_setting_box">
+                                <div class="o_setting_left_pane">
+                                    <field name="nonaguard_internet_facing"/>
+                                </div>
+                                <div class="o_setting_right_pane">
+                                    <label for="nonaguard_internet_facing"/>
+                                    <div class="text-muted">
+                                        Disable for intranet/VPN-only instances. Affects severity
+                                        of database listing and proxy mode findings.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

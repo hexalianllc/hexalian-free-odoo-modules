@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- ================================================================
+         Scan History Views  (Odoo 17.0+ expression syntax)
+         ================================================================ -->
+
+    <!-- Scan History: Tree View -->
+    <record id="nonaguard_scan_view_tree" model="ir.ui.view">
+        <field name="name">nonaguard.scan.tree</field>
+        <field name="model">nonaguard.scan</field>
+        <field name="arch" type="xml">
+            <tree string="NonaGuard Scan History" create="false" edit="false"
+                  decoration-success="status == 'success'"
+                  decoration-danger="status == 'error'"
+                  decoration-info="status == 'pending'">
+                <field name="scan_date"/>
+                <field name="name"/>
+                <field name="status" widget="badge"
+                       decoration-success="status == 'success'"
+                       decoration-danger="status == 'error'"
+                       decoration-info="status == 'pending'"/>
+                <field name="pulse_score"/>
+                <field name="modules_count"/>
+                <field name="custom_modules_count"/>
+                <field name="users_count"/>
+                <field name="warnings_count"/>
+                <field name="duration" string="Duration (s)"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Scan History: Form View -->
+    <record id="nonaguard_scan_view_form" model="ir.ui.view">
+        <field name="name">nonaguard.scan.form</field>
+        <field name="model">nonaguard.scan</field>
+        <field name="arch" type="xml">
+            <form string="NonaGuard Scan" create="false" edit="false">
+                <header>
+                    <field name="status" widget="statusbar"
+                           statusbar_visible="pending,success,error"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group string="Scan Details">
+                            <field name="scan_date"/>
+                            <field name="pulse_score"/>
+                            <field name="duration"/>
+                        </group>
+                        <group string="Statistics">
+                            <field name="modules_count"/>
+                            <field name="custom_modules_count"/>
+                            <field name="users_count"/>
+                            <field name="warnings_count"/>
+                        </group>
+                    </group>
+                    <group string="Summary"
+                           invisible="not summary">
+                        <field name="summary" nolabel="1"/>
+                    </group>
+                    <group string="Error Details"
+                           invisible="status != 'error'">
+                        <field name="error_message" nolabel="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_nonaguard_scan" model="ir.actions.act_window">
+        <field name="name">NonaGuard Scan History</field>
+        <field name="res_model">nonaguard.scan</field>
+        <field name="view_mode">tree,form</field>
+        <field name="context">{'create': False}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No scans yet
+            </p>
+            <p>
+                NonaGuard scans will appear here once synchronization is
+                enabled and the first sync completes. Go to
+                <b>Settings → NonaGuard</b> to configure your connection.
+            </p>
+        </field>
+    </record>
+
+    <!-- ================================================================
+         Activity Log Views
+         ================================================================ -->
+
+    <record id="nonaguard_log_view_tree" model="ir.ui.view">
+        <field name="name">nonaguard.log.tree</field>
+        <field name="model">nonaguard.log</field>
+        <field name="arch" type="xml">
+            <tree string="NonaGuard Activity Log" create="false" edit="false"
+                  decoration-danger="level == 'error'"
+                  decoration-warning="level == 'warning'"
+                  decoration-info="level == 'info'"
+                  decoration-muted="level == 'debug'">
+                <field name="create_date" string="Time"/>
+                <field name="level" widget="badge"
+                       decoration-danger="level == 'error'"
+                       decoration-warning="level == 'warning'"
+                       decoration-info="level == 'info'"/>
+                <field name="category" widget="badge"/>
+                <field name="message"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="nonaguard_log_view_form" model="ir.ui.view">
+        <field name="name">nonaguard.log.form</field>
+        <field name="model">nonaguard.log</field>
+        <field name="arch" type="xml">
+            <form string="NonaGuard Log Entry" create="false" edit="false">
+                <sheet>
+                    <group>
+                        <field name="create_date" string="Timestamp"/>
+                        <field name="level"/>
+                        <field name="category"/>
+                    </group>
+                    <group string="Message">
+                        <field name="message" nolabel="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_nonaguard_log" model="ir.actions.act_window">
+        <field name="name">NonaGuard Activity Log</field>
+        <field name="res_model">nonaguard.log</field>
+        <field name="view_mode">tree,form</field>
+        <field name="context">{'create': False}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No log entries yet
+            </p>
+            <p>
+                Activity logs will appear here as NonaGuard performs syncs,
+                heartbeats, and diagnostics.
+            </p>
+        </field>
+    </record>
+
+    <!-- ================================================================
+         Menu Items (under Settings → Administration)
+         ================================================================ -->
+
+    <menuitem id="menu_nonaguard_root"
+              name="NonaGuard"
+              parent="base.menu_administration"
+              sequence="100"
+              groups="nonaguard_connector.group_nonaguard_manager"/>
+
+    <menuitem id="menu_nonaguard_scan"
+              name="Scan History"
+              parent="menu_nonaguard_root"
+              action="action_nonaguard_scan"
+              sequence="10"/>
+
+    <menuitem id="menu_nonaguard_log"
+              name="Activity Log"
+              parent="menu_nonaguard_root"
+              action="action_nonaguard_log"
+              sequence="20"/>
+
+</odoo>

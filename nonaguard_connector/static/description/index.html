@@ -1,0 +1,757 @@
+<!-- NonaGuard Connector - Odoo App Store Description -->
+<!-- Odoo-compliant: no html/head/body/script tags, ASCII only -->
+
+<div class="oe_container">
+
+  <style type="text/css">
+    .ng-card {
+      border: 1px solid #d9d9d9;
+      border-radius: 10px;
+      padding: 20px;
+      background: linear-gradient(180deg, #fcfcfc 0%, #f7f7f7 100%);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .ng-note {
+      border: 1px solid #f4d06f;
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #fff9e8;
+      color: #5f4a00;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .ng-muted {
+      color: #666;
+      font-size: 12px;
+    }
+
+    .ng-table th {
+      background: #f4f6f8;
+      white-space: nowrap;
+    }
+
+    .ng-table th,
+    .ng-table td {
+      padding: 9px 8px;
+      border: 1px solid #ddd;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    .ng-check { color: #34a853; font-weight: bold; }
+    .ng-cross { color: #aaa; }
+    .ng-plan-solo    { background: #f0f4ff; }
+    .ng-plan-agency  { background: #f0faf4; }
+    .ng-plan-partner { background: #fff8f0; }
+    .ng-plan-ent     { background: #faf0ff; }
+  </style>
+
+  <!-- Setup Required Banner -->
+  <section class="oe_row oe_spaced" style="margin-bottom: 0;">
+    <div style="
+      background: #fff0f0;
+      border: 2px solid #d93025;
+      border-radius: 10px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    ">
+      <span style="font-size: 22px; line-height: 1; flex-shrink: 0;">&#x26A0;&#xFE0F;</span>
+      <div>
+        <strong style="color: #c5221f; font-size: 15px;">
+          A NonaGuard account is required to activate this connector.
+        </strong>
+        <p style="margin: 6px 0 0 0; color: #444; font-size: 13px; line-height: 1.5;">
+          This module transmits encrypted scan results to your NonaGuard dashboard.
+          A Solo plan or higher at
+          <a href="https://nonaguard.com/signup?utm_source=odoo_appstore&amp;utm_medium=connector_module&amp;utm_campaign=appstore"
+            target="_blank" rel="noopener noreferrer"
+            style="color: #c5221f; font-weight: bold;">nonaguard.com/signup</a>
+          is required to obtain an API token. All paid plans include a
+          <strong>3-day free trial &#x2014; no credit card required to start.</strong>
+        </p>
+        <p style="margin: 8px 0 0 0; color: #555; font-size: 13px; line-height: 1.5;">
+          &#x1F4A1; <strong>Want to try NonaGuard before subscribing?</strong>
+          Run a <strong>free on-demand API scan</strong> of any Odoo instance directly from
+          nonaguard.com &#x2014; no connector installation, no credit card needed.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Try Free First -->
+  <section class="oe_row oe_spaced" style="margin-top: 12px; margin-bottom: 0;">
+    <div style="
+      background: #f0faf4;
+      border: 1px solid #34a853;
+      border-radius: 10px;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    ">
+      <span style="font-size: 26px; line-height: 1; flex-shrink: 0;">&#x1F50D;</span>
+      <div>
+        <strong style="color: #1a7340; font-size: 14px;">Try NonaGuard free &#x2014; no credit card, no install needed</strong>
+        <p style="margin: 4px 0 0 0; color: #444; font-size: 13px; line-height: 1.5;">
+          Create a free account at nonaguard.com and run your first Odoo security and health scan
+          instantly using our <strong>API-based scanner</strong> (no connector needed).
+          When you are ready for automated continuous monitoring, subscribe to a paid plan
+          and activate this connector.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Get Started CTA -->
+  <section class="oe_row oe_spaced">
+    <div style="
+      background: linear-gradient(135deg, #e8f0fe 0%, #f0f4ff 100%);
+      border: 1px solid #4285f4;
+      border-radius: 10px;
+      padding: 20px 24px;
+      text-align: center;
+    ">
+      <p style="margin: 0 0 4px 0; font-size: 16px; font-weight: bold; color: #1a1a2e;">
+        Get started in 3 steps
+      </p>
+      <p style="margin: 0 0 6px 0; color: #555; font-size: 13px;">
+        1&#x2192; Create your account &nbsp;&nbsp;
+        2&#x2192; Subscribe to Solo plan ($49/mo) &nbsp;&nbsp;
+        3&#x2192; Copy your token and paste in Odoo Settings
+      </p>
+      <p style="margin: 0 0 14px 0; color: #34a853; font-size: 13px; font-weight: bold;">
+        &#x2713; 3-day free trial on all plans &nbsp;&middot;&nbsp; No credit card required to start
+        &nbsp;&middot;&nbsp; Annual billing saves ~17%
+      </p>
+      <a href="https://nonaguard.com/signup?utm_source=odoo_appstore&amp;utm_medium=connector_module&amp;utm_campaign=appstore"
+         target="_blank" rel="noopener noreferrer" style="
+           display: inline-block;
+           background: #4285f4;
+           color: #fff;
+           font-weight: bold;
+           font-size: 15px;
+           padding: 10px 28px;
+           border-radius: 6px;
+           text-decoration: none;
+         ">
+        Start free at nonaguard.com &#x2192;
+      </a>
+    </div>
+  </section>
+
+  <!-- Hero -->
+  <section class="oe_row oe_spaced">
+    <h1 class="oe_slogan">NonaGuard &#x2014; Odoo Security Audit &amp; Health Monitor</h1>
+    <h2 class="oe_slogan">Keep your Odoo secure, healthy, and audit-ready</h2>
+    <p class="oe_mt32" style="text-align:center; max-width: 900px; margin: 0 auto;">
+      NonaGuard continuously monitors your Odoo instance for security risks, compliance gaps,
+      upgrade blockers, and data quality issues. Encrypted scan results are pushed securely
+      to your NonaGuard dashboard. Your Odoo credentials never leave your server.
+    </p>
+    <p class="oe_mt16" style="text-align:center;">
+      250+ automated checks | Odoo 15 to 19 | Community and Enterprise
+    </p>
+    <p style="text-align:center;">
+      <strong>A Solo plan subscription at nonaguard.com is required to activate the connector and automatic syncing.</strong>
+    </p>
+    <p class="ng-muted" style="text-align:center; margin-top: 10px;">
+      Published pricing and limits are indicative and may change. See nonaguard.com for current terms.
+    </p>
+  </section>
+
+  <!-- What is NonaGuard -->
+  <section class="oe_row oe_spaced">
+    <div class="oe_span12 ng-card">
+      <h3 style="margin-top: 0;">What is NonaGuard?</h3>
+      <p>
+        NonaGuard is a security and health monitoring platform for Odoo. It detects
+        security vulnerabilities, permission misconfigurations, financial data quality
+        issues, and upgrade blockers, then surfaces everything in a single dashboard
+        at nonaguard.com.
+      </p>
+      <p>
+        This Odoo module (the connector) runs inside your Odoo instance and transmits
+        encrypted scan results to your dashboard automatically. A Solo plan or higher
+        at nonaguard.com is required to activate automatic synchronization.
+      </p>
+      <p style="margin-bottom: 0;">
+        Supported versions: Odoo 15.0, 16.0, 17.0, 18.0, 19.0.
+        Compatible with Community and Enterprise editions.
+      </p>
+    </div>
+  </section>
+
+  <!-- Screenshots -->
+  <section class="oe_row oe_spaced">
+    <h2 class="oe_slogan">Screenshots</h2>
+    <div class="oe_span6" style="padding-right: 10px; box-sizing: border-box;">
+      <div style="border: 1px solid #d9d9d9; border-radius: 8px; overflow: hidden;">
+        <img src="NonaGuard1.png" alt="NonaGuard settings panel"
+          style="width: 100%; height: auto; display: block;">
+        <div style="padding: 12px 14px;">
+          <strong>Settings: connection, status, and environment</strong>
+          <p style="margin: 8px 0 0 0;">
+            Token setup, connection checks, environment detection,
+            sync interval, and manual sync trigger.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="oe_span6" style="padding-left: 10px; box-sizing: border-box;">
+      <div style="border: 1px solid #d9d9d9; border-radius: 8px; overflow: hidden;">
+        <img src="NonaGuard2.png" alt="NonaGuard activity log"
+          style="width: 100%; height: auto; display: block;">
+        <div style="padding: 12px 14px;">
+          <strong>Activity log inside Odoo</strong>
+          <p style="margin: 8px 0 0 0;">
+            Full audit trail for syncs, heartbeat events, webhook commands,
+            remediation actions, and errors.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What the connector monitors -->
+  <section class="oe_row oe_spaced">
+    <h2 class="oe_slogan">What the Connector Monitors</h2>
+    <div class="oe_span6">
+      <ul>
+        <li>Security and ACL permission audit for access rule risks.</li>
+        <li>User and admin exposure checks across all installed modules.</li>
+        <li>Cron health and overdue background task detection.</li>
+        <li>Upgrade readiness scoring with migration blockers and effort signals.</li>
+        <li>OCA module compatibility and deprecation detection.</li>
+      </ul>
+    </div>
+    <div class="oe_span6">
+      <ul>
+        <li>Email queue, SMTP, and third-party integration health.</li>
+        <li>Financial data quality: reconciliation and payment consistency.</li>
+        <li>Compliance checklist for critical Odoo configuration controls.</li>
+        <li>Opportunity detection: upsell signals and revenue risk indicators.</li>
+        <li>Remote remediation actions with full audit trail (Agency plan and above).</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Sync Frequency by Plan -->
+  <section class="oe_row oe_spaced">
+    <h2 class="oe_slogan">Automatic Sync Frequency by Plan</h2>
+    <div class="oe_span3">
+      <h3>Solo ($49/mo)</h3>
+      <p>
+        Automatic sync <strong>once per day</strong>.<br/>
+        Manual sync available at any time from Odoo Settings.
+      </p>
+    </div>
+    <div class="oe_span3">
+      <h3>Agency ($129/mo)</h3>
+      <p>
+        Automatic sync <strong>every 6 hours</strong>.<br/>
+        Immediate scan trigger from dashboard via signed webhook.
+      </p>
+    </div>
+    <div class="oe_span3">
+      <h3>Partner ($299/mo)</h3>
+      <p>
+        Automatic sync <strong>every 2 hours</strong>.<br/>
+        Priority scan queue and full remote command access.
+      </p>
+    </div>
+    <div class="oe_span3">
+      <h3>Enterprise (custom)</h3>
+      <p>
+        Automatic sync <strong>every hour</strong>.<br/>
+        Dedicated CSM, custom templates, SSO, 2h SLA.
+      </p>
+    </div>
+  </section>
+
+  <!-- Plans and Features Table -->
+  <section class="oe_row oe_spaced">
+    <h2 class="oe_slogan">Plans and Features</h2>
+    <p class="oe_mt16" style="text-align:center;">
+      This Odoo module can be installed at no cost.
+      A <strong>Solo plan or higher</strong> at nonaguard.com is required to activate
+      connector syncing and access dashboard features.
+      All paid plans include a <strong>3-day free trial</strong>.
+      Annual billing saves approximately <strong>17% (2 months free)</strong>.
+    </p>
+    <div class="oe_span12" style="overflow-x: auto;">
+      <table class="table table-bordered ng-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+        <thead>
+          <tr>
+            <th style="min-width:200px;">Feature</th>
+            <th>Free<br/><span style="font-weight:normal;">$0</span></th>
+            <th class="ng-plan-solo">Solo<br/><span style="font-weight:normal;">$49/mo</span></th>
+            <th class="ng-plan-agency">Agency<br/><span style="font-weight:normal;">$129/mo</span></th>
+            <th class="ng-plan-partner">Partner<br/><span style="font-weight:normal;">$299/mo</span></th>
+            <th class="ng-plan-ent">Enterprise<br/><span style="font-weight:normal;">Contact sales</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Capacity -->
+          <tr>
+            <td colspan="6" style="background:#f9f9f9; font-size:11px; color:#666; padding:4px 8px; text-transform:uppercase; letter-spacing:0.05em;">Capacity</td>
+          </tr>
+          <tr>
+            <td>Odoo instances</td>
+            <td>1</td>
+            <td class="ng-plan-solo">3</td>
+            <td class="ng-plan-agency">15</td>
+            <td class="ng-plan-partner">50</td>
+            <td class="ng-plan-ent">Unlimited</td>
+          </tr>
+          <tr>
+            <td>Scans per month</td>
+            <td>3 (API scan)</td>
+            <td class="ng-plan-solo">30 + overage<sup>1</sup></td>
+            <td class="ng-plan-agency">150</td>
+            <td class="ng-plan-partner">Unlimited</td>
+            <td class="ng-plan-ent">Unlimited</td>
+          </tr>
+          <tr>
+            <td>Deep scans per month</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo">5</td>
+            <td class="ng-plan-agency">30</td>
+            <td class="ng-plan-partner">Unlimited</td>
+            <td class="ng-plan-ent">Unlimited</td>
+          </tr>
+          <tr>
+            <td>Team members</td>
+            <td>1</td>
+            <td class="ng-plan-solo">2</td>
+            <td class="ng-plan-agency">5</td>
+            <td class="ng-plan-partner">Unlimited</td>
+            <td class="ng-plan-ent">Unlimited</td>
+          </tr>
+          <tr>
+            <td>Concurrent scans</td>
+            <td>1</td>
+            <td class="ng-plan-solo">1</td>
+            <td class="ng-plan-agency">4</td>
+            <td class="ng-plan-partner">8</td>
+            <td class="ng-plan-ent">20</td>
+          </tr>
+          <tr>
+            <td>Data retention</td>
+            <td>3 days</td>
+            <td class="ng-plan-solo">90 days</td>
+            <td class="ng-plan-agency">1 year</td>
+            <td class="ng-plan-partner">Unlimited</td>
+            <td class="ng-plan-ent">Unlimited</td>
+          </tr>
+          <!-- Connector -->
+          <tr>
+            <td colspan="6" style="background:#f9f9f9; font-size:11px; color:#666; padding:4px 8px; text-transform:uppercase; letter-spacing:0.05em;">Connector &amp; Monitoring</td>
+          </tr>
+          <tr>
+            <td>Odoo connector (this module)</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Automatic sync schedule</td>
+            <td><span class="ng-cross">Manual (API scan)</span></td>
+            <td class="ng-plan-solo">Daily</td>
+            <td class="ng-plan-agency">Every 6 hours</td>
+            <td class="ng-plan-partner">Every 2 hours</td>
+            <td class="ng-plan-ent">Every hour</td>
+          </tr>
+          <tr>
+            <td>Continuous monitoring &amp; alerts</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo">Email</td>
+            <td class="ng-plan-agency">Email + webhooks</td>
+            <td class="ng-plan-partner">Email + webhooks</td>
+            <td class="ng-plan-ent">Email + webhooks</td>
+          </tr>
+          <tr>
+            <td>Remote remediation actions</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Webhook integrations</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <!-- Dashboard Features -->
+          <tr>
+            <td colspan="6" style="background:#f9f9f9; font-size:11px; color:#666; padding:4px 8px; text-transform:uppercase; letter-spacing:0.05em;">Dashboard &amp; Reporting</td>
+          </tr>
+          <tr>
+            <td>Security and permission scans</td>
+            <td>Basic (API scan)</td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Pulse score and grade</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Full scan details</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>AI insights</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>PDF audit reports</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Upgrade readiness analysis</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Financial risk analysis</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Opportunity detection</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Trend analytics</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Benchmarking</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <!-- Agency / Partner Features -->
+          <tr>
+            <td colspan="6" style="background:#f9f9f9; font-size:11px; color:#666; padding:4px 8px; text-transform:uppercase; letter-spacing:0.05em;">Agency &amp; Partner Features</td>
+          </tr>
+          <tr>
+            <td>Client portal</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>White-label branding</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Agency dashboard</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Automated proposals &amp; client reports</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency">Unlimited</td>
+            <td class="ng-plan-partner">Unlimited</td>
+            <td class="ng-plan-ent">Unlimited</td>
+          </tr>
+          <tr>
+            <td>Bulk operations</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Billing passthrough</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>API access</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency">Read-only</td>
+            <td class="ng-plan-partner">Full</td>
+            <td class="ng-plan-ent">Full</td>
+          </tr>
+          <tr>
+            <td>Custom scan rules</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Compliance templates</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Sales playbooks</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-partner"><span class="ng-check">&#x2713;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <tr>
+            <td>Audit log</td>
+            <td><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-solo"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-agency"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-partner"><span class="ng-cross">&#x2014;</span></td>
+            <td class="ng-plan-ent"><span class="ng-check">&#x2713;</span></td>
+          </tr>
+          <!-- Support -->
+          <tr>
+            <td colspan="6" style="background:#f9f9f9; font-size:11px; color:#666; padding:4px 8px; text-transform:uppercase; letter-spacing:0.05em;">Support</td>
+          </tr>
+          <tr>
+            <td>Support</td>
+            <td>Community</td>
+            <td class="ng-plan-solo">Email (48h, best effort)</td>
+            <td class="ng-plan-agency">Priority (12h, best effort)</td>
+            <td class="ng-plan-partner">Priority (4h, best effort)</td>
+            <td class="ng-plan-ent">Dedicated CSM (2h SLA)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="oe_span12" style="margin-top: 12px;">
+      <p class="ng-note">
+        <sup>1</sup> Solo plan: 30 scans/month included. Additional scans available at $2.00 per scan
+        (opt-in overage billing, monthly cap applies).<br/>
+        Legal notice: prices, plan limits, and support response times shown here are informational and subject to change.
+        This listing is not a service-level agreement (SLA). NonaGuard reports are advisory and do not constitute
+        an obligation to operate or fix your Odoo environment.
+      </p>
+    </div>
+  </section>
+
+  <!-- Security Architecture -->
+  <section class="oe_row oe_spaced">
+    <h2 class="oe_slogan">Security Architecture</h2>
+    <div class="oe_span12">
+      <ul>
+        <li>HMAC-SHA256 webhook signature verification on every inbound command.</li>
+        <li>Encrypted token storage: Fernet AES-128-CBC with PBKDF2-derived key.</li>
+        <li>Replay attack protection with a 5-minute timestamp window.</li>
+        <li>PostgreSQL-backed rate limiting for all webhook requests.</li>
+        <li>Circuit breaker with automatic throttling on repeated sync failures.</li>
+        <li>Explicit confirmation required for all destructive remote actions.</li>
+        <li>No Odoo credentials or raw database contents leave your server.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Installation -->
+  <section class="oe_row oe_spaced">
+    <h2 class="oe_slogan">Installation in 4 Steps</h2>
+    <ol>
+      <li>Create your account at <strong>nonaguard.com</strong> and subscribe to a Solo plan or higher (3-day free trial, no credit card required).</li>
+      <li>Install <strong>nonaguard_connector</strong> from Odoo Apps (or upload the ZIP). Requires Odoo <em>System Administrator</em> group.</li>
+      <li>
+        After install, click <strong>"Run Setup Wizard"</strong> in the banner at the top of
+        <strong>Settings</strong> (or go to <strong>Settings &#x2192; Technical &#x2192; NonaGuard</strong> and search "NonaGuard").
+        Paste your connector token from <strong>nonaguard.com/dashboard &#x2192; Settings &#x2192; Instances</strong>.
+      </li>
+      <li>Click <strong>Test Connection</strong> to verify the token is accepted, then click <strong>Activate &amp; First Sync</strong> to start monitoring.</li>
+    </ol>
+    <p>
+      No Odoo restart required. Dependencies: <code>base</code> and <code>base_setup</code> only. No SSH access or
+      server changes needed.
+    </p>
+    <p class="ng-muted">
+      The connector reads and transmits diagnostic metadata only. You remain responsible for remediation actions and
+      production operations.
+    </p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="oe_row oe_spaced">
+    <h2 class="oe_slogan">FAQ</h2>
+
+    <h4>Is this Odoo module free?</h4>
+    <p>
+      The module itself can be installed at no cost. However, a Solo plan or higher
+      at nonaguard.com is required to activate connector syncing and access scan results
+      in the dashboard. All paid plans include a 3-day free trial with no upfront charge.
+      Annual billing saves approximately 17%.
+    </p>
+
+    <h4>Can I try NonaGuard without paying?</h4>
+    <p>
+      Yes. Create a free account at nonaguard.com and run an on-demand API scan of your Odoo
+      instance without installing this connector and without a paid plan. The connector enables
+      <em>automatic</em> continuous monitoring and requires a paid plan.
+    </p>
+
+    <h4>What happens if I exceed the Solo plan scan limit?</h4>
+    <p>
+      Solo plan includes 30 scans per month. You can opt in to overage billing at $2.00 per
+      additional scan, subject to a configurable monthly cap. Agency, Partner, and Enterprise
+      plans have unlimited scans and are not subject to overage.
+    </p>
+
+    <h4>Does this module send Odoo credentials or database data to the cloud?</h4>
+    <p>
+      No. Credentials and raw database contents stay on your server.
+      Only encrypted scan result payloads are transmitted to the NonaGuard API.
+    </p>
+
+    <h4>Does it work with Odoo Community Edition?</h4>
+    <p>
+      Yes. Both Community and Enterprise editions are supported across Odoo 15 to 19.
+    </p>
+
+    <h4>Can I trigger a scan from the NonaGuard dashboard?</h4>
+    <p>
+      Yes. The dashboard can trigger an immediate scan in Odoo via a signed HMAC-SHA256 webhook.
+      Available on Agency plans and above.
+    </p>
+
+    <h4>Who supports this module?</h4>
+    <p>
+      Hexalian LLC (NonaGuard).
+      Contact: <a href="mailto:support@hexalian.com">support@hexalian.com</a>
+    </p>
+  </section>
+
+  <!-- CTA -->
+  <section class="oe_row oe_spaced">
+    <div class="oe_span12"
+      style="text-align:center; border: 2px solid #4285f4; border-radius: 10px; padding: 30px 24px; background: linear-gradient(135deg, #e8f0fe 0%, #f0f4ff 100%);">
+      <h2 style="margin-top: 0; color: #1a1a2e;">Start monitoring your Odoo today</h2>
+      <p style="color: #34a853; font-weight: bold; font-size: 15px; margin-bottom: 4px;">
+        &#x2713; 3-day free trial on all plans &nbsp;&middot;&nbsp; No credit card required
+        &nbsp;&middot;&nbsp; Annual billing saves ~17%
+      </p>
+      <p style="margin-bottom: 16px; color: #444;">
+        Create your account at nonaguard.com, subscribe to a paid plan,
+        then come back to paste your API token here.
+      </p>
+      <a href="https://nonaguard.com/signup?utm_source=odoo_appstore&amp;utm_medium=connector_module&amp;utm_campaign=appstore_bottom"
+         target="_blank" rel="noopener noreferrer" style="
+           display: inline-block;
+           background: #4285f4;
+           color: #fff;
+           font-weight: bold;
+           font-size: 15px;
+           padding: 12px 32px;
+           border-radius: 6px;
+           text-decoration: none;
+           margin-bottom: 8px;
+         ">
+        Start free at nonaguard.com &#x2192;
+      </a>
+    </div>
+  </section>
+
+</div>
+        
+        
+        
+        
+        
+        
+        
+        
+        <!-- Hexalian: Odoo Apps support -->
+        <div class="content-section" style="text-align: center; background: #f8fafc; padding: 28px 20px; margin-top: 32px; border-top: 1px solid #e2e8f0; border-radius: 8px;">
+            <h2 style="color: #312e81; margin-bottom: 12px;">Support &amp; contact</h2>
+            
+            <p style="font-size: 1.05em; line-height: 1.8; margin: 0 0 8px 0;">
+                Questions, setup help, or bug reports:
+                <a href="mailto:support@hexalian.com">support@hexalian.com</a>
+            </p>
+            <p style="font-size: 0.9em; color: #64748b; margin: 0;">
+                Built by Hexalian LLC &middot; Odoo 17.0 Community &amp; Enterprise
+            </p>
+            <p style="font-size: 0.85em; color: #94a3b8; margin: 12px 0 0 0;">
+                ZIP buyers: see README.md in this module for Gumroad, store, and book links.
+            </p>
+        </div>
+        <!-- Hexalian: Related modules -->
+        <div class="content-section" style="text-align: center; padding: 24px 16px; background: #f8fafc;">
+            <h2 style="color: #875A7B; margin-bottom: 16px;">Related Odoo modules (Odoo 17)</h2>
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/hex_sale_margin_analyzer" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">Sales Margin Analyzer</a>
+            </div>
+<div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/hex_report_studio" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">Hex Report Studio</a>
+            </div>
+<div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/hex_bulk_order_form" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">B2B Quick Order & Bulk Order Form</a>
+            </div>
+<div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/hex_website_announcement_bar" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">Website Promo Banner & Announcement Bar</a>
+            </div>
+            </div>
+        </div>
+        <!-- Hexalian: end footers -->

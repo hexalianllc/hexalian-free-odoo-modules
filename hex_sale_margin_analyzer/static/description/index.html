@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    
+    <title>Sales Margin Analyzer - Odoo 17 Module | Hexalian</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Real-time profit visibility on sales orders with cost protection alerts.">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">Never Sell at a Loss Again</h2>
+            <h3 class="oe_slogan">Real-Time Profit Margin Visibility for Smart B2B Sales Teams</h3>
+
+            <div class="oe_span12 text-center" style="margin-top: 32px;">
+                <span class="badge"
+                    style="background:#875A7B; color:white; padding:6px 12px; border-radius:4px; margin:5px;">Odoo
+                    17.0+</span>
+                <span class="badge"
+                    style="background:#875A7B; color:white; padding:6px 12px; border-radius:4px; margin:5px;">Real-Time
+                    Margins</span>
+                <span class="badge"
+                    style="background:#875A7B; color:white; padding:6px 12px; border-radius:4px; margin:5px;">Visual
+                    Indicators</span>
+                <span class="badge"
+                    style="background:#875A7B; color:white; padding:6px 12px; border-radius:4px; margin:5px;">Loss
+                    Prevention</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="oe_container oe_dark">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">The Problem</h2>
+            <h3 class="oe_slogan">Most sales teams quote blindly without knowing profitability</h3>
+            <div class="oe_span6">
+                <p class="oe_mt32">
+                    <span class="fa fa-exclamation-triangle fa-2x"
+                        style="color:#dc3545; float:left; margin-right:16px;"></span>
+                    <strong>Accidental Losses:</strong> Sales reps create quotations without seeing profit margins.
+                    They unknowingly sell below cost, eroding company profitability order by order.
+                </p>
+                <p class="oe_mt32">
+                    <span class="fa fa-eye-slash fa-2x" style="color:#dc3545; float:left; margin-right:16px;"></span>
+                    <strong>No Visibility:</strong> Margin calculations happen after the fact - in reports,
+                    accounting, or management dashboards. By then, it's too late to negotiate better terms.
+                </p>
+            </div>
+            <div class="oe_span6">
+                <p class="oe_mt32">
+                    <span class="fa fa-line-chart fa-2x" style="color:#dc3545; float:left; margin-right:16px;"></span>
+                    <strong>Poor Negotiations:</strong> Without real-time margin data, sales teams lack leverage.
+                    They can't make informed pricing decisions during customer conversations.
+                </p>
+                <p class="oe_mt32">
+                    <span class="fa fa-users fa-2x" style="color:#dc3545; float:left; margin-right:16px;"></span>
+                    <strong>Management Frustration:</strong> Managers discover unprofitable orders after confirmation.
+                    No way to enforce minimum margins or review risky deals proactively.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">The Solution</h2>
+            <h3 class="oe_slogan">Instant profit visibility with intelligent color-coded alerts</h3>
+
+            <div class="oe_span4 text-center">
+                <span class="fa fa-tachometer fa-3x" style="color:#875A7B;"></span>
+                <h4>Real-Time Calculation</h4>
+                <p class="text-muted">Margins update instantly as sales reps build quotes - no waiting for reports</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-traffic-light fa-3x" style="color:#875A7B;"></span>
+                <h4>Visual Health Indicators</h4>
+                <p class="text-muted">Green/Yellow/Red badges show margin health at a glance - no math required</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-shield fa-3x" style="color:#875A7B;"></span>
+                <h4>Loss Prevention</h4>
+                <p class="text-muted">Bright red alerts when selling below cost - protect profitability automatically
+                </p>
+            </div>
+        </div>
+
+        <div class="oe_row oe_spaced" style="margin-top:32px;">
+            <div class="oe_span4 text-center">
+                <span class="fa fa-list-ol fa-3x" style="color:#875A7B;"></span>
+                <h4>Per-Line Visibility</h4>
+                <p class="text-muted">See margins on every order line - identify problematic products instantly</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-lock fa-3x" style="color:#875A7B;"></span>
+                <h4>Role-Based Access</h4>
+                <p class="text-muted">Control who sees costs vs margins - managers get full visibility</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-cog fa-3x" style="color:#875A7B;"></span>
+                <h4>Configurable Thresholds</h4>
+                <p class="text-muted">Set your own healthy/warning/danger levels - customize to your business</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Module Configuration -->
+    <section class="oe_container oe_dark">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Settings] Easy Configuration</h2>
+            <h3 class="oe_slogan">Enable in seconds from Sales &#8594; Settings</h3>
+
+            <div class="oe_span12">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:20px;">Configuration Panel</h4>
+                <div class="oe_screenshot" style="text-align: center; margin-bottom: 20px;">
+                    <img src="Captura111.png"
+                        style="max-width: 100%; border: 1px solid #e4e4e4; border-radius: 4px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-center" style="margin-bottom:30px;">
+                    Access settings from <strong>Sales &#8594; Configuration &#8594; Settings</strong>. Configure margin thresholds
+                    and visibility rules with simple checkboxes and percentages.
+                </p>
+                <div class="alert alert-info mt-3 mx-5" role="alert">
+                    <strong>[Tip]  Default Thresholds:</strong>
+                    <ul class="mb-0">
+                        <li><strong style="color:#28a745;">Green (Healthy):</strong> Margins above 30%</li>
+                        <li><strong style="color:#ffc107;">Yellow (Warning):</strong> Margins between 15-30%</li>
+                        <li><strong style="color:#dc3545;">Red (Danger):</strong> Margins below 15% or at loss</li>
+                    </ul>
+                    <p class="mt-2 mb-0">Customize these percentages to match your business model!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sales Order View -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Analytics] Live Margin Dashboard</h2>
+            <h3 class="oe_slogan">All the data your sales team needs, right where they work</h3>
+
+            <div class="oe_span12">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">Sales Order with Margin Analysis</h4>
+                <div class="oe_screenshot" style="text-align: center; margin-bottom: 20px;">
+                    <img src="Captura222.png"
+                        style="max-width: 100%; border: 1px solid #e4e4e4; border-radius: 4px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-center text-muted" style="margin-bottom:30px;">
+                    An elegant info banner appears at the top of every sales order showing total margin amount,
+                    percentage, and overall health status.
+                </p>
+                <div class="mt-3 mx-5">
+                    <h5 style="color:#875A7B;">What Sales Reps See:</h5>
+                    <ul>
+                        <li><strong>Total Margin Amount:</strong> Dollar value of total profit on the order</li>
+                        <li><strong>Margin Percentage:</strong> Overall profitability as a percentage of revenue</li>
+                        <li><strong>Health Status Badge:</strong> Instant visual indicator
+                            (Excellent/Good/Warning/Danger/Loss)</li>
+                        <li><strong>Per-Line Breakdown:</strong> Individual margins for each product line</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Line-Level Details -->
+    <section class="oe_container oe_dark">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;"> Line-by-Line Intelligence</h2>
+            <h3 class="oe_slogan">Identify problematic products instantly</h3>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B;">Order Line Columns:</h4>
+                <ul class="oe_mt16">
+                    <li><strong>Cost:</strong> Unit cost from product (manager-only by default)</li>
+                    <li><strong>Margin $:</strong> Profit amount per line</li>
+                    <li><strong>Margin %:</strong> Profitability percentage</li>
+                    <li><strong>Status Badge:</strong> Color-coded health indicator</li>
+                </ul>
+            </div>
+            <div class="oe_span6">
+                <h4 style="color:#875A7B;">Smart Indicators:</h4>
+                <ul class="oe_mt16">
+                    <li><strong style="color:#28a745;">Green:</strong> Excellent/Good margins - profitable sales</li>
+                    <li><strong style="color:#ffc107;">Yellow:</strong> Warning - margins below target</li>
+                    <li><strong style="color:#dc3545;">Red:</strong> Danger/Loss - immediate attention needed</li>
+                    <li><strong>Optional Columns:</strong> Show/hide based on user preference</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- List View -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Templates] Quotations List Overview</h2>
+            <h3 class="oe_slogan">See profitability of all orders at a glance</h3>
+
+            <div class="oe_span12">
+                <div class="oe_screenshot" style="text-align: center; margin-bottom: 20px;">
+                    <img src="Captura333.png"
+                        style="max-width: 100%; border: 1px solid #e4e4e4; border-radius: 4px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+                <p class="text-center text-muted" style="margin-bottom:30px;">
+                    The Sales Order list view now includes Margin Amount, Margin Percentage, and a colored Health
+                    Indicator.
+                    Easily spot which orders are performing well and which ones need attention without even opening
+                    them.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;"> Perfect For</h2>
+            <h3 class="oe_slogan">Industries that need profitability protection</h3>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">B2B Sales Teams</h4>
+                <p class="text-muted text-center">
+                    Complex pricing negotiations require real-time margin visibility. Sales reps need to know their
+                    floor price during customer conversations, not after.
+                </p>
+            </div>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">Manufacturing Companies</h4>
+                <p class="text-muted text-center">
+                    Material costs fluctuate. Ensure sales prices stay ahead of rising costs by monitoring margins
+                    on every quote before confirmation.
+                </p>
+            </div>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">Distribution & Wholesale</h4>
+                <p class="text-muted text-center">
+                    Tight margins require precision. Identify which customers and products are profitable vs. which
+                    are dragging down overall profitability.
+                </p>
+            </div>
+
+            <div class="oe_span6">
+                <h4 style="color:#875A7B; text-align:center; margin-bottom:15px;">Sales Management</h4>
+                <p class="text-muted text-center">
+                    Get visibility into team performance beyond revenue. Track which salespeople maintain healthy
+                    margins and which need coaching.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Impact -->
+    <section class="oe_container oe_dark">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;"> Business Impact</h2>
+            <h3 class="oe_slogan">Real results from better margin visibility</h3>
+
+            <div class="oe_span4 text-center">
+                <span class="fa fa-ban fa-3x" style="color:#28a745;"></span>
+                <h4>Prevent Losses</h4>
+                <p class="text-muted">Stop accidental below-cost sales before they happen - protect bottom line</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-comments fa-3x" style="color:#28a745;"></span>
+                <h4>Better Negotiations</h4>
+                <p class="text-muted">Sales reps negotiate from strength with real-time margin data</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-eye fa-3x" style="color:#28a745;"></span>
+                <h4>Management Visibility</h4>
+                <p class="text-muted">Proactive oversight - catch risky deals before they're confirmed</p>
+            </div>
+
+            <div class="oe_row oe_spaced" style="margin-top:32px;">
+                <div class="oe_span4 text-center">
+                    <span class="fa fa-search fa-3x" style="color:#28a745;"></span>
+                    <h4>Product Intelligence</h4>
+                    <p class="text-muted">Identify which products are profitable and which need pricing adjustments</p>
+                </div>
+                <div class="oe_span4 text-center">
+                    <span class="fa fa-graduation-cap fa-3x" style="color:#28a745;"></span>
+                    <h4>Team Training</h4>
+                    <p class="text-muted">Coach sales team on pricing strategy with concrete margin data</p>
+                </div>
+                <div class="oe_span4 text-center">
+                    <span class="fa fa-line-chart fa-3x" style="color:#28a745;"></span>
+                    <h4>Strategic Pricing</h4>
+                    <p class="text-muted">Make data-driven pricing decisions based on actual profitability</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specs -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h2 class="oe_slogan" style="color:#875A7B;">[Settings] Technical Specifications</h2>
+
+            <div class="oe_span4 text-center">
+                <span class="fa fa-check-circle fa-3x" style="color:#875A7B;"></span>
+                <h4>Compatibility</h4>
+                <p class="text-muted">Odoo 17.0<br>(Community and Enterprise)</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-puzzle-piece fa-3x" style="color:#875A7B;"></span>
+                <h4>Dependencies</h4>
+                <p class="text-muted">sale_management, product</p>
+            </div>
+            <div class="oe_span4 text-center">
+                <span class="fa fa-language fa-3x" style="color:#875A7B;"></span>
+                <h4>Translations</h4>
+                <p class="text-muted">EN English / ES Spanish<br>(Fully Translated)</p>
+            </div>
+        </div>
+    </section>
+        <!-- Hexalian: Odoo Apps support -->
+        <div class="content-section" style="text-align: center; background: #f8fafc; padding: 28px 20px; margin-top: 32px; border-top: 1px solid #e2e8f0; border-radius: 8px;">
+            <h2 style="color: #312e81; margin-bottom: 12px;">Support &amp; contact</h2>
+            <p style="font-size: 0.95em; color: #475569; margin: 0 0 12px 0;"><strong>Free module</strong> &mdash; full source included.</p>
+            <p style="font-size: 1.05em; line-height: 1.8; margin: 0 0 8px 0;">
+                Questions, setup help, or bug reports:
+                <a href="mailto:support@hexalian.com">support@hexalian.com</a>
+            </p>
+            <p style="font-size: 0.9em; color: #64748b; margin: 0;">
+                Built by Hexalian LLC &middot; Odoo 17.0 Community &amp; Enterprise
+            </p>
+            <p style="font-size: 0.85em; color: #94a3b8; margin: 12px 0 0 0;">
+                ZIP buyers: see README.md in this module for Gumroad, store, and book links.
+            </p>
+        </div>
+        <!-- Hexalian: Related modules -->
+        <div class="content-section" style="text-align: center; padding: 24px 16px; background: #f8fafc;">
+            <h2 style="color: #875A7B; margin-bottom: 16px;">Related Odoo modules (Odoo 17)</h2>
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/hex_bulk_order_form" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">B2B Quick Order & Bulk Order Form</a>
+            </div>
+<div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/hex_report_studio" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">Hex Report Studio</a>
+            </div>
+<div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/hex_sale_quick_notes" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">Smart Notes & Templates</a>
+            </div>
+<div style="display:inline-block;width:22%;min-width:140px;margin:8px;padding:12px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top;text-align:center;">
+                <a href="https://apps.odoo.com/apps/modules/17.0/nonaguard_connector" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;font-size:0.9em;text-decoration:none;">NonaGuard Connector</a>
+            </div>
+            </div>
+        </div>
+        <!-- Hexalian: end footers -->
+
+        <!-- Footer -->
+    <section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <div class="oe_span12 text-center">
+                <h3 style="color:#875A7B;">Developed by Hexalian LLC</h3>
+                <p class="text-muted">Premium Odoo Modules & Customization</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

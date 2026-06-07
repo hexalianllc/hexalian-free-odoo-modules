@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Add Margin Analyzer settings to Sales Configuration -->
+    <record id="view_sale_config_settings_margin_analyzer" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.margin.analyzer</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="sale.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='quotation_order_setting_container']" position="after">
+                <block title="Margin Analysis" id="margin_analyzer_block">
+                    <setting id="margin_analyzer_settings" help="Enable real-time profit margin visibility on Sales Orders">
+                        <field name="enable_margin_analyzer"/>
+                        <div class="content-group mt-3" invisible="not enable_margin_analyzer">
+                            <div class="row mt-2">
+                                <label for="margin_healthy_threshold" string="Healthy Margin (%)" class="col-lg-4 o_light_label"/>
+                                <field name="margin_healthy_threshold" class="col-lg-2" widget="percentage"/>
+                            </div>
+                            <div class="row mt-2">
+                                <label for="margin_warning_threshold" string="Warning Margin (%)" class="col-lg-4 o_light_label"/>
+                                <field name="margin_warning_threshold" class="col-lg-2" widget="percentage"/>
+                            </div>
+                            <div class="row mt-2">
+                                <label for="show_cost_to_salespeople" string="Show Costs to Sales Team" class="col-lg-4 o_light_label"/>
+                                <field name="show_cost_to_salespeople" class="col-lg-2"/>
+                            </div>
+                            <div class="alert alert-info mt-3" role="alert">
+                                <strong>💡 How it works:</strong>
+                                <ul class="mb-0">
+                                    <li><strong>Green:</strong> Margin above healthy threshold</li>
+                                    <li><strong>Yellow:</strong> Margin between warning and healthy</li>
+                                    <li><strong>Red:</strong> Margin below warning threshold or at loss</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.zip
+*.egg-info/
+dist/
+build/
+*.mo
+*.pyc
+.DS_Store
+*.swp
+*.swo
+*~

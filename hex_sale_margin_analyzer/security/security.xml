@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    
+    <!-- Security Group: Margin Analyzer - Cost Visibility -->
+    <record id="group_margin_cost_visibility" model="res.groups">
+        <field name="name">Margin Analyzer: See Product Costs</field>
+        <field name="category_id" ref="base.module_category_sales_sales"/>
+        <field name="comment">Users in this group can see product costs and detailed cost breakdowns in Sales Orders</field>
+    </record>
+
+    <!-- Security Group: Margin Analyzer - Margin Visibility (Toggleable via Settings) -->
+    <record id="group_margin_visible" model="res.groups">
+        <field name="name">Margin Analyzer: Show Margins</field>
+        <field name="comment">Internal group to control visibility of margin fields based on settings</field>
+    </record>
+
+    <!-- Default Visibility: Add to Employees (base.group_user) by default -->
+    <record id="base.group_user" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('group_margin_visible'))]"/>
+    </record>
+
+    <!-- Managers always see costs: group_sale_manager IMPLIES group_margin_cost_visibility -->
+    <record id="sales_team.group_sale_manager" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('group_margin_cost_visibility'))]"/>
+    </record>
+
+</odoo>

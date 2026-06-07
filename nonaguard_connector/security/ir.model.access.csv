@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_nonaguard_scan_manager,nonaguard.scan.manager,model_nonaguard_scan,nonaguard_connector.group_nonaguard_manager,1,1,1,1
+access_nonaguard_scan_user,nonaguard.scan.user,model_nonaguard_scan,base.group_user,1,0,0,0
+access_nonaguard_log_manager,nonaguard.log.manager,model_nonaguard_log,nonaguard_connector.group_nonaguard_manager,1,1,1,1
+access_nonaguard_log_user,nonaguard.log.user,model_nonaguard_log,base.group_user,1,0,0,0
+access_nonaguard_setup_wizard,nonaguard.setup.wizard,model_nonaguard_setup_wizard,nonaguard_connector.group_nonaguard_manager,1,1,1,1
+access_ir_logging_nonaguard,ir.logging nonaguard read,base.model_ir_logging,nonaguard_connector.group_nonaguard_manager,1,0,0,0

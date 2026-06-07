@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ACTION -->
+    <record id="action_hex_note_template" model="ir.actions.act_window">
+        <field name="name">Note Templates</field>
+        <field name="res_model">hex.note.template</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a new Smart Note Template
+            </p>
+            <p>
+                Define reusable text snippets. Use placeholders like {{ object.partner_id.name }} to automatically insert customer names, dates, or totals.
+            </p>
+        </field>
+    </record>
+
+    <!-- TREE VIEW -->
+    <record id="view_hex_note_template_tree" model="ir.ui.view">
+        <field name="name">hex.note.template.tree</field>
+        <field name="model">hex.note.template</field>
+        <field name="arch" type="xml">
+            <tree string="Note Templates">
+                <field name="name"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- FORM VIEW -->
+    <record id="view_hex_note_template_form" model="ir.ui.view">
+        <field name="name">hex.note.template.form</field>
+        <field name="model">hex.note.template</field>
+        <field name="arch" type="xml">
+            <form string="Note Template">
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name" class="oe_edit_only"/>
+                        <h1><field name="name" placeholder="e.g., Delivery Instructions"/></h1>
+                    </div>
+                    <group>
+                        <field name="auto_copy_to_invoice"/>
+                    </group>
+                    <notebook>
+                        <page string="Content">
+                            <field name="body" nolabel="1" placeholder="Type your note here..."/>
+                        </page>
+                        <page string="Cheat Sheet &amp; Help">
+                            <div class="alert alert-info" role="status">
+                                <strong>How to use variables:</strong><br/>
+                                You can use <code>{{ object.field_name }}</code> to insert dynamic values.
+                            </div>
+                            <group>
+                                <group string="Common Variables">
+                                    <ul>
+                                        <li>Customer Name: <code>{{ object.partner_id.name }}</code></li>
+                                        <li>Order Date: <code>{{ object.date_order }}</code></li>
+                                        <li>Total Amount: <code>{{ object.amount_total }}</code></li>
+                                        <li>Currency: <code>{{ object.currency_id.name }}</code></li>
+                                        <li>User Name: <code>{{ user.name }}</code></li>
+                                    </ul>
+                                </group>
+                                <group string="Advanced Variables">
+                                    <ul>
+                                        <li>Company Name: <code>{{ object.company_id.name }}</code></li>
+                                        <li>Company Phone: <code>{{ object.company_id.phone }}</code></li>
+                                        <li>Payment Terms: <code>{{ object.payment_term_id.name }}</code></li>
+                                        <li>Salesperson: <code>{{ object.user_id.name }}</code></li>
+                                        <li>Salesperson Email: <code>{{ object.user_id.email }}</code></li>
+                                    </ul>
+                                </group>
+                                <group string="Tips">
+                                    <p>Select this template in any Sales Order, Invoice, or Purchase Order to automatically insert the text.</p>
+                                </group>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- MENU ITEM -->
+    <menuitem id="menu_hex_note_template"
+              name="Note Templates"
+              parent="sale.menu_sale_config"
+              action="action_hex_note_template"
+              sequence="101"/>
+</odoo>
